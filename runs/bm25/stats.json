@@ -1,0 +1,7 @@
+{
+  "num_docs": 5183,
+  "num_queries": 1109,
+  "avg_query_time_sec": 0.021987875266801783,
+  "build_index_time_sec": 0.5376148223876953,
+  "total_retrieval_time_sec": 25.206454277038574
+}

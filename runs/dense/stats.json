@@ -1,0 +1,15 @@
+{
+  "num_docs": 5183,
+  "num_queries": 1109,
+  "doc_embeddings_shape": [
+    5183,
+    384
+  ],
+  "query_embeddings_shape": [
+    1109,
+    384
+  ],
+  "embedding_time_sec": 737.1199910640717,
+  "retrieval_total_time_sec": 2.1437652111053467,
+  "avg_query_time_sec": 0.001933061506857842
+}
