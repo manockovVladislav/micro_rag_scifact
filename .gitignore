@@ -1,0 +1,22 @@
+# Python/Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Local data (do not commit datasets)
+data/
+
+# Large artifacts
+*.npy
+
+# Exclude local test notebook from index
+notebooks/14_test.ipynb
+
+# Keep text reports versioned
+!*.txt

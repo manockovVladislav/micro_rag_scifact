@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+tqdm
+requests
+datasets
+sentence-transformers
+fastembed
+rank-bm25
+scikit-learn
+pyarrow
+fsspec
+huggingface-hub
+jupyterlab
+ipywidgets

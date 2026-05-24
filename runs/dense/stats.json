@@ -9,7 +9,7 @@
     1109,
     384
   ],
-  "embedding_time_sec": 737.1199910640717,
-  "retrieval_total_time_sec": 2.1437652111053467,
-  "avg_query_time_sec": 0.001933061506857842
+  "embedding_time_sec": 465.99497985839844,
+  "retrieval_total_time_sec": 1.9171206951141357,
+  "avg_query_time_sec": 0.001728693142573612
 }
